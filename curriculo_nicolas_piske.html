@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Currículo - Nicolas Piske</title>
+  <style>
+    :root { --navy: #17324d; --blue: #28658a; --ink: #263442; --muted: #617181; --line: #dce4eb; --paper: #ffffff; --bg: #eef2f6; }
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 32px 16px; background: var(--bg); color: var(--ink); font-family: Arial, Helvetica, sans-serif; line-height: 1.55; }
+    .resume { width: min(850px, 100%); margin: 0 auto; background: var(--paper); box-shadow: 0 8px 28px rgba(20, 42, 60, .10); }
+    header { padding: 38px 46px 30px; background: var(--navy); color: white; }
+    h1 { margin: 0 0 14px; font-size: 32px; letter-spacing: .4px; }
+    .contact { display: grid; grid-template-columns: 1fr 1fr; gap: 5px 22px; font-size: 13px; color: #e6eef5; }
+    .contact p { margin: 0; overflow-wrap: anywhere; }
+    main { padding: 30px 46px 42px; }
+    section { margin: 0 0 25px; }
+    h2 { margin: 0 0 12px; padding-bottom: 7px; color: var(--blue); border-bottom: 2px solid var(--line); font-size: 15px; letter-spacing: 1.1px; text-transform: uppercase; }
+    p { margin: 0 0 8px; }
+    .intro { font-size: 14px; }
+    .item { margin-bottom: 12px; }
+    .item strong { color: var(--navy); }
+    .date { color: var(--muted); font-size: 13px; }
+    ul { margin: 7px 0 0; padding-left: 19px; }
+    li { margin: 4px 0; }
+    @media (max-width: 600px) {
+      body { padding: 0; background: white; }
+      .resume { box-shadow: none; }
+      header { padding: 30px 24px 24px; }
+      main { padding: 25px 24px 34px; }
+      .contact { grid-template-columns: 1fr; }
+      h1 { font-size: 28px; }
+    }
+    @media print {
+      body { padding: 0; background: white; }
+      .resume { width: 100%; box-shadow: none; }
+      header { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+    }
+  </style>
+</head>
+<body>
+  <article class="resume">
+    <header>
+      <h1>Nicolas Piske</h1>
+      <div class="contact">
+        <p><strong>Endereço:</strong> Rua Itaiopólis, nº 69, Bairro Pomeranos, Timbó</p>
+        <p><strong>Telefone:</strong> 47 991252292</p>
+        <p><strong>E-mail:</strong> nicolas_piske@estudante.sesisenai.org.br</p>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <h2>Perfil</h2>
+        <p class="intro">Sou estudante do curso Aprendizagem Industrial de Auxiliar em Instalações Elétricas, Automação e Processos de Apoio Industrial. Estudo no ensino fundamental da Escola Municipal Erwin Prade.</p>
+      </section>
+
+      <section>
+        <h2>Formação acadêmica</h2>
+        <div class="item">
+          <p><strong>Escola Municipal Erwin Prade</strong></p>
+          <p>Ensino Fundamental Completo <span class="date">(2025/2026)</span></p>
+        </div>
+        <div class="item">
+          <p><strong>Escola Municipal São Roque</strong></p>
+          <p class="date">2018/2024</p>
+        </div>
+        <div class="item">
+          <p><strong>SENAI</strong></p>
+          <p>Aprendizagem Industrial de Auxiliar em Instalações Elétricas, Automação e Processos de Apoio Industrial</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Experiência profissional</h2>
+        <div class="item">
+          <p><strong>METISA</strong> <span class="date">| 22/01/2026 a 11/12/2026</span></p>
+          <p>Cargo: Jovem Aprendiz</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Premiações</h2>
+        <ul>
+          <li>Medalhista OBA 2024</li>
+          <li>Medalhista OBMEP 2025</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Área de estudo</h2>
+        <p>Desenvolvimento em Projetos Elétricos Prediais</p>
+      </section>
+    </main>
+  </article>
+</body>
+</html>
